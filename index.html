@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subrat Acharya | Web Developer & Security Enthusiast</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap"
+    rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-BhYsMer3.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C81_XeYc.css">
+</head>
+
+<body>
+  <!-- Three.js Canvas Persistent Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Advanced Custom Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-brand">SA.</div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active" data-target="home">Home</a></li>
+      <li><a href="#about" class="nav-link" data-target="about">About</a></li>
+      <li><a href="#experience" class="nav-link" data-target="experience">Experience</a></li>
+      <li><a href="#education" class="nav-link" data-target="education">Education</a></li>
+      <li><a href="#skills" class="nav-link" data-target="skills">Skills</a></li>
+      <li><a href="#resume" class="nav-link" data-target="resume">Resume</a></li>
+      <li><a href="#contact" class="nav-link" data-target="contact">Contact</a></li>
+      <li>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main Container for Views -->
+  <main id="app-container">
+
+    <!-- HOME VIEW -->
+    <div id="view-home" class="view active-view">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="greeting">Hi, my name is</p>
+          <h1 class="name">Subrat Acharya.</h1>
+          <h2 class="title">Web Developer & Security Enthusiast.</h2>
+          <p class="bio">I am a Computer Science Engineering student blending the art of Web Development with the rigor
+            of Cybersecurity. Building secure, robust, and beautiful digital experiences.</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- ABOUT VIEW -->
+    <div id="view-about" class="view">
+      <section class="section">
+        <h2 class="section-heading">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text glass-card">
+            <p>Hello! I'm an enthusiastic Computer Science Engineering student at Pandit Deendayal Energy University,
+              with a strong passion for both Web Development and Cybersecurity.</p>
+            <p>I enjoy building dynamic web experiences using modern technologies while also diving deep into network
+              security, utilizing tools like Burp Suite, Wireshark, and Nmap to ensure systems are robust and secure.
+            </p>
+            <p>When I'm not coding or hunting for vulnerabilities, you can find me travelling, trekking, or immersing
+              myself in creative projects.</p>
+          </div>
+
+          <div class="image-gallery">
+            <!-- User's Real Photo -->
+            <div class="image-wrapper profile-photo">
+              <img src="/headshot.jpg" alt="Subrat Acharya"
+                onerror="this.src='https://via.placeholder.com/400x400/050505/3b82f6?text=Subrat'" />
+              <div class="image-backdrop"></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+    <!-- EXPERIENCE VIEW -->
+    <div id="view-experience" class="view">
+      <section class="section">
+        <h2 class="section-heading">Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <h3>Software Engineer Intern</h3>
+              <h4>AURAWEB</h4>
+              <p class="date">Feb 2026 - May 2026</p>
+              <ul>
+                <li>Developed and maintained web applications focusing on performance and user experience.</li>
+                <li>Collaborated with the team to implement new features and fix bugs.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <h3>Minor Web Development Project</h3>
+              <h4>Self-Directed</h4>
+              <p class="date">Recent</p>
+              <ul>
+                <li>Designed and implemented web development with HTML, CSS, and Javascript.</li>
+                <li>Improved system performance through optimized code and database queries.</li>
+                <li>Tested basic web security issues using Burp Suite and performed network scanning using Nmap.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <h3>Intern / Data Collector</h3>
+              <h4>Health Foundation Nepal</h4>
+              <p class="date">June 2024 - July 2024</p>
+              <ul>
+                <li>Designed posters for social awareness campaigns.</li>
+                <li>Actively participated as volunteer in health camps.</li>
+                <li>Gathered and entered patient information accurately into systems.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- EDUCATION VIEW -->
+    <div id="view-education" class="view">
+      <section class="section">
+        <h2 class="section-heading">Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <h3>B.Tech Computer Science Engineering</h3>
+              <h4>Pandit Deendayal Energy University, Gandhinagar, Gujarat</h4>
+              <p class="date">2023 - 2027</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <h3>Higher Secondary (+2, NEB Board)</h3>
+              <h4>Trinity International College, Dillibazar, Kathmandu</h4>
+              <p class="date">2019 - 2021</p>
+              <p>GPA: 3.24</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <h3>Secondary Education Examination (SEE)</h3>
+              <h4>Tulsi Boarding Secondary School, Tulsipur Dang</h4>
+              <p class="date">2019</p>
+              <p>GPA: 3.35</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- SKILLS VIEW -->
+    <div id="view-skills" class="view">
+      <section class="section">
+        <h2 class="section-heading">Skills & Certifications</h2>
+        <div class="skills-cert-grid">
+          <div class="skills-container glass-card">
+            <h3>Technical Skills</h3>
+            <div class="skills-badges">
+              <span>HTML/CSS/JS</span>
+              <span>ReactJS</span>
+              <span>Python</span>
+              <span>SQL</span>
+              <span>Git & GitHub</span>
+              <span>Linux Fundamentals</span>
+              <span>Basic Networking</span>
+              <span>Burp Suite</span>
+              <span>Wireshark</span>
+              <span>Nmap</span>
+            </div>
+          </div>
+          <div class="certs-container glass-card">
+            <h3>Certifications</h3>
+            <ul class="cert-list">
+              <li>
+                <a href="/AWSTechnicalEssentials.pdf" target="_blank"
+                  style="display: flex; align-items: center; gap: 1rem; width: 100%;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-award">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                  AWS Technical Essentials
+                </a>
+              </li>
+              <li>
+                <a href="/AWSCloudPractitioner.pdf" target="_blank"
+                  style="display: flex; align-items: center; gap: 1rem; width: 100%;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-award">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                  AWS Cloud Practitioner Essentials
+                </a>
+              </li>
+              <li>
+                <a href="/AmazonConnect.pdf" target="_blank"
+                  style="display: flex; align-items: center; gap: 1rem; width: 100%;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-award">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                  Amazon Connect: Implementing Chat in Connect
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- RESUME VIEW -->
+    <div id="view-resume" class="view">
+      <section class="section" style="text-align: center;">
+        <h2 class="section-heading" style="justify-content: center;">My Resume</h2>
+        <div class="glass-card" style="max-width: 600px; margin: 0 auto;">
+          <p style="margin-bottom: 2rem; font-size: 1.2rem;">You can download my full resume detailing all my
+            professional experience, education, and skills in Web Development and Cybersecurity.</p>
+          <a href="/SubratResume.pdf" class="btn-primary massive-btn" download="SubratResume.pdf"
+            style="margin-bottom: 2rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" x2="12" y1="15" y2="3" />
+            </svg>
+            Download Resume
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <!-- CONTACT VIEW -->
+    <div id="view-contact" class="view">
+      <section class="section">
+        <h2 class="section-heading">Get In Touch</h2>
+        <div class="contact-card glass-card">
+          <p>I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try
+            my best to get back to you!</p>
+          <div class="contact-info" style="display: flex; flex-direction: column; align-items: center; gap: 2rem;">
+            <div class="info-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-mail">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <a href="mailto:subratacharya8@gmail.com">subratacharya8@gmail.com</a>
+            </div>
+            <div class="social-links" style="display: flex; gap: 2rem;">
+              <a href="https://www.linkedin.com/in/subrat-acharya-240bb3337/" target="_blank" class="social-icon"
+                style="color: var(--text-primary); transition: color 0.3s ease; display: inline-block;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <a href="https://github.com/subratracharya8" target="_blank" class="social-icon"
+                style="color: var(--text-primary); transition: color 0.3s ease; display: inline-block;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+              </a>
+            </div>
+            <div class="info-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-phone">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a href="tel:+918570907155">+91 8570907155</a>
+            </div>
+            <div class="info-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-map-pin">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Gandhinagar, Gujarat</span>
+            </div>
+          </div>
+          <a href="mailto:subratacharya8@gmail.com" class="btn-primary">Say Hello</a>
+        </div>
+      </section>
+
+      <!-- Footer on last page -->
+      <footer>
+        <p>Designed & Built by <span>Subrat Acharya</span></p>
+      </footer>
+    </div>
+  </main>
+
+</body>
+
+</html>
